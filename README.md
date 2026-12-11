@@ -35,7 +35,7 @@ manju-producer-skill/
 ### 方式二：Claude Code 等 CLI
 
 ```bash
-npx skills add <你的GitHub用户名>/manju-producer-skill
+npx skills add James996cell/manju-producer-skill
 ```
 
 或手动把整个文件夹复制到 `~/.claude/skills/manju-producer/`。
